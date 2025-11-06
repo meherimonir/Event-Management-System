@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+.main-banner {
+  background-image: url(Images/banner4edit.jpg);
+  background-position: center center;
+  background-size: cover;
+  min-height: 380px;
+  border-radius: 23px;
+  padding: 80px 60px;
+}
+
+.main-banner h5 {
+  font-size: 25px;
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.main-banner h4 {
+  font-size: 45px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.main-banner h4 em {
+  font-style: normal;
+  color: #ec6090;
+}
+
+.container{
+    
+    
+    background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2));
+    background-position:center;
+    background-size: cover;
+    padding-left: 8%;
+    padding-right: 8%;
+    box-sizing: border-box;
+}
+
+.navbar{
+    
+    height: 12%;
+    display: flex;
+    align-items: center;
+    
+}
+
+nav1 ul li{
+    
+    list-style: none ;
+    
+}
+
+nav1 ul li a{
+    
+    font-family: "Lucida Handwriting";
+    text-decoration: none;
+    color: #fff;
+    font-size: 40px;
+    
+}
+
+nav{
+    
+    flex: 1;
+    text-align: right;
+}
+
+
+
+nav ul li{
+    
+    list-style: none;
+    display: inline-block;
+    margin-left: 60px;
+}
+
+nav ul li a{
+    
+    text-decoration: none;
+    color: #fff;
+    font-size: 13px;
+}
+
+.card {
+    
+    width: 390px;
+    height: 290px;
+    display: inline-block;
+    border-radius: 10px;
+    padding: 15px 25px;
+    box-sizing: border-box;
+    cursor: pointer;
+    margin: 10px 15px;
+    background-position: center;
+    background-size: cover;
+    transition: transform 0.5s;
+    
+    
+}
+
+.card a{
+    
+    text-decoration: none;
+}
+
+.ev1{
+    
+   background-image: url(Images/Wed.jpg); 
+}
+
+.ev2{
+    
+   background-image: url(Images/BD.jpg); 
+}
+
+
+.ev3{
+    
+   background-image: url(Images/Grad.jpg); 
+}
+
+
+.ev4{
+    
+   background-image: url(Images/cul.jpg);
+}
+
+
+.ev5{
+    
+   background-image: url(Images/Exhib.jpg); 
+}
+
+
+
+.ev6{
+    
+   background-image: url(Images/food_3.jpeg); 
+}
+
+.ev7{
+    
+   background-image: url(Images/sci_fair.jpg); 
+}
+
+.ev8{
+    
+   background-image: url(Images/sem_3.jpg); 
+}
+
+.ev9{
+    
+   background-image: url(Images/Conc.jpg); 
+}
+
+.card:hover{
+    
+    transform: translateY(-10px);
+}
+
+h4{
+    
+    color: aliceblue;
+    text-shadow: 0 0 5px #000000;
+}
+
+h1{
+    
+    font-family: "Lucida Handwriting";
+    color: #fff;
+    
+    
+}
+
+
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background-color: #c19770;
+    color: #fff;
+}

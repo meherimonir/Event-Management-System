@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+    <link rel="stylesheet" href="testC_prod.css">
+
+    <style>
+
+        /* Style for the shopping cart */
+.cart {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-top: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cart h2 {
+    margin: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+.cart-items {
+    list-style: none;
+    padding: 0;
+}
+
+.cart-item {
+    display: flex;
+    margin: 10px 0;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.cart-item img {
+    width: 80px;
+    height: 80px;
+    margin-right: 10px;
+}
+
+.cart-item-dets {
+    flex-grow: 1;
+}
+
+.cart-item-heading {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.g-price {
+    font-size: 16px;
+    color: #d9534f; /* Red color for price */
+}
+
+.cart-math {
+    margin-top: 20px;
+}
+
+.cart-math-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.cart-math-header {
+    font-weight: bold;
+}
+
+/* Add some space and styling to the "Add to Cart" button */
+.add-to-cart {
+    background-color: #337ab7;
+    color: #fff;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: #286090;
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Products</h1>
+    </header>
+    <main>
+        <div class="product-row">
+            <div class="product">
+                <div class="product-image">
+                    <img src="Images/pink_flower.jpg" alt="Product 1 Image">
+                </div>
+                <div class="product-info">
+                    <h2>Pink Flowers</h2>
+                    <p>Beautiful Pink Flowers</p>
+                    <p><strong>Price:</strong> 300tk</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="Images/white_flowers.jpg" alt="Product 2 Image">
+                </div>
+                <div class="product-info">
+                    <h2>White Flowers</h2>
+                    <p>Beautiful White Flowers</p>
+                    <p><strong>Price:</strong> 350tk</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="Images/yellow_flowers.jpg" alt="Product 3 Image">
+                </div>
+                <div class="product-info">
+                    <h2>Yellow Flowers</h2>
+                    <p>Beautiful Yellow Flowers</p>
+                    <p><strong>Price:</strong> 250tk</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            
+            
+            <div class="product">
+                <div class="product-image">
+                    <img src="Images/blue_ballon.jpg" alt="Product 4 Image">
+                </div>
+                <div class="product-info">
+                    <h2>Blue Ballons</h2>
+                    <p>Ballons</p>
+                    <p><strong>Price:</strong> 200tk</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            
+            
+            
+            
+            <div class="product">
+                <div class="product-image">
+                    <img src="Images/red_balloon.jpg" alt="Product 5 Image">
+                </div>
+                <div class="product-info">
+                    <h2>Red Ballons</h2>
+                    <p>Ballons</p>
+                    <p><strong>Price:</strong> 200tk</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            
+            
+            
+            
+            
+            <div class="product">
+                <div class="product-image">
+                    <img src="Images/white_balloon.jpg" alt="Product 6 Image">
+                </div>
+                <div class="product-info">
+                    <h2>White Ballons</h2>
+                    <p>Ballons</p>
+                    <p><strong>Price:</strong> 200tk</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            
+            
+            
+            <div class="product">
+                <div class="product-image">
+                    <img src="Images/pinkblue_light.jpg" alt="Product 6 Image">
+                </div>
+                <div class="product-info">
+                    <h2>Pink and Blue lights</h2>
+                    <p>Lights</p>
+                    <p><strong>Price:</strong> 4000tk</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            
+            
+            
+            
+            <div class="product">
+                <div class="product-image">
+                    <img src="Images/multi_light.jpg" alt="Product 6 Image">
+                </div>
+                <div class="product-info">
+                    <h2>Multicolor lights</h2>
+                    <p>Lights</p>
+                    <p><strong>Price:</strong> 12000tk</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            
+            
+            
+            
+            
+            <div class="product">
+                <div class="product-image">
+                    <img src="Images/yellowgreen_light.jpg" alt="Product 6 Image">
+                </div>
+                <div class="product-info">
+                    <h2>Yellow and Green lights</h2>
+                    <p>Lights</p>
+                    <p><strong>Price:</strong> 4000tk</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+        <div class="cart">
+            <h2>Shopping Cart</h2>
+            <ul class="cart-items"></ul>
+            <div class="cart-math"></div>
+        </div>
+    </main>
+
+    <div class="cart">
+        <h2>Shopping Cart</h2>
+        <ul class="cart-items"></ul>
+        <div class="cart-math"></div>
+    </div>
+</div>
+
+<script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js'></script>
+    <!-- Add jQuery library -->
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js'></script>
+
+    <!-- Include your JavaScript code -->
+    <script>
+        $(document).ready(function () {
+            let subtotal = 0;
+    
+            const calculateTax = (subtotal) => {
+                const tax = subtotal * 0.13;
+                const formattedTax = tax.toFixed(2);
+                return formattedTax;
+            };
+    
+            const calculateTotal = (subtotal) => {
+                const tax = calculateTax(subtotal);
+                const total = parseFloat(subtotal) + parseFloat(tax);
+                const formattedTotal = total.toFixed(2);
+                return formattedTotal;
+            };
+    
+            const getImgLink = (title) => {
+                // Define image links for your products here
+                // Modify this function according to your image URLs
+                // Example:
+                // if (title === 'Pink Flowers') {
+                //     return 'Images/pink_flower.jpg';
+                // }
+                return 'default_image_url'; // Default image URL
+            };
+    
+            $('.add-to-cart').on('click', function () {
+                const product = $(this).closest('.product');
+                const title = product.find('h2').text();
+                const priceParagraph = product.find('p:contains("Price:")');
+                const priceText = priceParagraph.text();
+                const price = parseFloat(priceText.replace('Price:', '').replace('tk', '').trim());
+    
+                if (!isNaN(price)) {
+                    const imgLink = getImgLink(title);
+    
+                    const element = `
+                        <li class="cart-item">
+                            <img src="${imgLink}" alt="${title}">
+                            <div class="cart-item-dets">
+                                <p class="cart-item-heading">${title}</p>
+                                <p class="g-price">$${price.toFixed(2)}</p>
+                            </div>
+                        </li>
+                    `;
+                    $('.cart-items').append(element);
+    
+                    subtotal += price;
+    
+                    const formattedSubtotal = subtotal.toFixed(2);
+                    const tax = calculateTax(subtotal);
+                    const total = calculateTotal(subtotal);
+    
+                    $('.cart-math').html(`
+                        <p class="cart-math-item">
+                            <span class="cart-math-header">Subtotal:</span>
+                            <span class="g-price subtotal">$${formattedSubtotal}</span>
+                        </p>
+                        <p class="cart-math-item">
+                            <span class="cart-math-header">Tax:</span>
+                            <span class="g-price tax">$${tax}</span>
+                        </p>
+                        <p class="cart-math-item">
+                            <span class="cart-math-header">Total:</span>
+                            <span class="g-price total">$${total}</span>
+                        </p>
+                    `);
+                }
+            });
+        });
+    </script>
+    
+</body>
+</html>
